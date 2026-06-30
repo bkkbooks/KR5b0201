@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0201/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0201/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 玉籙大齋第一日早朝儀
+  date: '2015-08-29 00:12:31.264670'
+  source:
+    repository: kanripo
+    path: KR5b0201
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0201_000-ZTDZ.yaml, hash: 'sha256:d40c68a67cc381b12c4d39372e83f92be4b54b0bbcfddab4b54fc146a3a74120'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0201_000-ZTDZ.markers.yaml, hash: 'sha256:477998d6f3586a2bbc132f38e1dbe63c4188877d29048617da590fc90d661c1c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0201_SJB_000-090162c
+    span:
+    - body
+    - 0
+    - 1563
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:f256561f0d94470e0f7341e79f199182f75a8342b6602774dc49ecfc68eed818
